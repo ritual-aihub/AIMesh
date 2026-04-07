@@ -8,16 +8,6 @@ const User = require('../models/User');
 // @route   GET api/auth
 // @desc    Get user by token
 // @access  Private
-exports.getCurrentUser = async (req, res) => {
-  try {
-    const user = await User.findById(req.user.id).select('-password');
-    return res.status(200).json(user);
-  } catch (err) {
-    console.error(err.message);
-    return res.status(500).send('Internal server error');
-  }
-};
-
 // @route   POST api/auth
 // @desc    Authenticate user & get token
 // @access  Public

@@ -46,7 +46,6 @@
         "showReuseMessage": false,
         "close": true
       },
-
       "options": {
         "cwd": "${workspaceFolder}",
         "env": {
@@ -73,7 +72,6 @@
         "showReuseMessage": false,
         "clear": true
       },
-      
       "runOptions": {
         "runOn": "folderOpen"
       }
