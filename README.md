@@ -1,4 +1,4 @@
-# AI Mesh - Ritual
+# AI Mesh
 
 ## Web3 AI Agent Platform & Decentralized MarketPlace
 
