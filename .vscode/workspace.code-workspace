@@ -4,7 +4,6 @@
             "path": "."
         }
     ],
-
     "settings": {
         "editor.tabSize": 2,
         "editor.formatOnSave": true,
